@@ -22,10 +22,8 @@ dist-ssr
 scripts
 
 #ENV File
-.env
 
  Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 extensions.json
 .idea
@@ -47,3 +45,7 @@ npm-shrinkwrap.json
 
 
 test_snapshots
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
